@@ -67,6 +67,29 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
+  // 6. 재생목록: 목록에서 고른 영상을 큰 화면에서 재생
+  var frame = document.getElementById("player-frame");
+  if (frame) {
+    var playerTitle = document.getElementById("player-title");
+    var playerLink = document.getElementById("player-link");
+    document.querySelectorAll(".playlist-item").forEach(function (item) {
+      item.addEventListener("click", function (event) {
+        event.preventDefault();
+        var id = item.dataset.video;
+        frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1";
+        playerTitle.textContent = item.querySelector(".playlist-text").lastChild.textContent.trim();
+        playerLink.href = item.href;
+        document.querySelectorAll(".playlist-item").forEach(function (other) {
+          other.classList.toggle("playing", other === item);
+          if (other === item) { other.setAttribute("aria-current", "true"); } else { other.removeAttribute("aria-current"); }
+        });
+        if (window.matchMedia("(max-width: 900px)").matches) {
+          frame.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+      });
+    });
+  }
+
   // 5. 문의 양식: 종류에 따라 항목 바꾸기 + 입력 확인 (실제 전송 없음)
   var form = document.getElementById("contact-form");
   if (!form) { return; }
