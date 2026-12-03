@@ -1,0 +1,124 @@
+// ㈜펜테크 홈페이지 개편안 – 공통 스크립트
+document.addEventListener("DOMContentLoaded", function () {
+  // 1. 모바일 메뉴 열고 닫기
+  var menuButton = document.querySelector(".menu-button");
+  var nav = document.getElementById("site-nav");
+  if (menuButton && nav) {
+    menuButton.addEventListener("click", function () {
+      var isOpen = nav.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+    });
+  }
+
+  // 2. 탭 전환 (공법 소개, 연혁) – 주소의 #roof 같은 값으로 바로 열 수 있다
+  document.querySelectorAll('[role="tablist"]').forEach(function (tablist) {
+    var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute("aria-selected", String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+      });
+      if (focus) { tab.focus(); }
+    }
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener("click", function () {
+        select(tab, false);
+        history.replaceState(null, "", "#" + tab.getAttribute("aria-controls"));
+      });
+      tab.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowRight") { select(tabs[(i + 1) % tabs.length], true); }
+        if (e.key === "ArrowLeft") { select(tabs[(i - 1 + tabs.length) % tabs.length], true); }
+      });
+    });
+    var hash = location.hash.slice(1);
+    tabs.forEach(function (t) {
+      if (t.getAttribute("aria-controls") === hash) { select(t, false); }
+    });
+  });
+
+  // 3. 시공 사례 부위 필터
+  var filterButtons = document.querySelectorAll(".filter-button");
+  var videos = document.querySelectorAll(".cases-section .video-card");
+  var count = document.getElementById("filter-count");
+  filterButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      var filter = button.dataset.filter;
+      var shown = 0;
+      filterButtons.forEach(function (b) {
+        b.classList.toggle("active", b === button);
+        b.setAttribute("aria-pressed", String(b === button));
+      });
+      videos.forEach(function (card) {
+        card.hidden = filter !== "all" && card.dataset.category !== filter;
+        if (!card.hidden) { shown += 1; }
+      });
+      if (count) { count.textContent = button.textContent + " 영상 " + shown + "편"; }
+    });
+  });
+
+  // 4. 자주 묻는 질문 열고 닫기
+  document.querySelectorAll(".faq-question").forEach(function (q) {
+    q.addEventListener("click", function () {
+      var open = q.getAttribute("aria-expanded") === "true";
+      q.setAttribute("aria-expanded", String(!open));
+      document.getElementById(q.getAttribute("aria-controls")).hidden = open;
+    });
+  });
+
+  // 5. 문의 양식: 종류에 따라 항목 바꾸기 + 입력 확인 (실제 전송 없음)
+  var form = document.getElementById("contact-form");
+  if (!form) { return; }
+  var result = document.getElementById("form-result");
+  var companyLabel = document.getElementById("company-label");
+
+  function applyType() {
+    var isPartner = form.elements.type.value === "partner";
+    form.querySelectorAll(".quote-only").forEach(function (el) { el.hidden = isPartner; });
+    companyLabel.textContent = isPartner ? "업체명" : "회사명 · 단지명";
+  }
+  form.querySelectorAll('input[name="type"]').forEach(function (r) { r.addEventListener("change", applyType); });
+  if (new URLSearchParams(location.search).get("type") === "partner") {
+    form.querySelector('input[value="partner"]').checked = true;
+  }
+  applyType();
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    var errors = [];
+    ["name", "company", "phone", "email", "message"].forEach(function (id) {
+      var input = form.elements[id];
+      var empty = input.value.trim() === "";
+      input.classList.toggle("invalid", empty);
+      input.setAttribute("aria-invalid", String(empty));
+      if (empty) { errors.push(input.labels[0].textContent.replace("*", "").trim()); }
+    });
+    var email = form.elements.email;
+    if (email.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
+      email.classList.add("invalid");
+      email.setAttribute("aria-invalid", "true");
+      errors.push("이메일 형식");
+    }
+    var phone = form.elements.phone;
+    if (phone.value.trim() && !/^[0-9-]{9,13}$/.test(phone.value.trim())) {
+      phone.classList.add("invalid");
+      phone.setAttribute("aria-invalid", "true");
+      errors.push("연락처 형식(숫자와 -)");
+    }
+    if (!form.elements.agree.checked) { errors.push("개인정보 수집 동의"); }
+
+    result.className = "form-result";
+    if (errors.length) {
+      result.textContent = "다음 항목을 확인해 주세요: " + errors.join(", ");
+      result.classList.add("error");
+      var firstBad = form.querySelector(".invalid");
+      if (firstBad) { firstBad.focus(); }
+    } else {
+      result.textContent = "입력이 확인되었습니다. 수업용 개편안이라 실제로 전송되지는 않습니다.";
+      result.classList.add("success");
+      form.reset();
+      applyType();
+    }
+  });
+});
