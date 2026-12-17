@@ -130,7 +130,7 @@ h2 small, h3 small { font-size: 0.6em; color: var(--muted); font-weight: 700; ma
 .photo-floor { background-image: url("images/home/floor.webp"); }
 .photo-road { background-image: url("images/home/road.webp"); }
 .photo-poly { background-image: url("images/home/poly.webp"); }
-.area-product.product-text { font-size: 18px; letter-spacing: 0.02em; }
+.area-product.product-text { gap: 10px; color: var(--logo); font-size: 19px; }
 .aireka-strip { display: grid; grid-template-columns: 280px 1fr auto; gap: 32px; align-items: center; margin-top: 48px; padding: 20px 32px 20px 20px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(90deg, white, var(--accent-soft)); color: var(--ink); text-decoration: none; transition: border-color 0.2s, box-shadow 0.2s; }
 .aireka-strip:hover { border-color: #b9cff5; box-shadow: 0 12px 28px rgba(16, 19, 63, 0.08); }
 .aireka-strip-photo { aspect-ratio: 16 / 9; border-radius: 12px; background: url("images/home/aireka.webp") center / cover no-repeat; }
@@ -194,7 +194,6 @@ h2 small, h3 small { font-size: 0.6em; color: var(--muted); font-weight: 700; ma
 .product-logo + h2, .product-logo + h3, .product-logos + h2 { margin-top: 0; }
 .product-logos { display: flex; gap: 28px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
 .product-logos .product-logo { margin-bottom: 0; }
-.product-name-mark { display: inline-block; margin: 0 0 14px; padding: 10px 16px; border: 2px solid var(--logo); border-radius: 8px; color: var(--logo); font-size: 18px; font-weight: 800; letter-spacing: 0.12em; line-height: 1; }
 .problem-list.three { grid-template-columns: repeat(3, 1fr); }
 .media-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; list-style: none; margin: 0; padding: 0; }
 .media-card { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 12px 12px 18px; border: 1px solid var(--line); border-radius: 14px; background: white; color: var(--ink); text-decoration: none; transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; }

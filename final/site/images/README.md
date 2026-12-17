@@ -34,3 +34,4 @@
 | tech/poly-1.webp, home/poly.webp | 폴리우레아 · 광주시민체육관 야외 수영장 | images/technology/list_05/example_01.webp |
 | tech/poly-2.webp | 폴리우레아 · 실내수영장 | images/technology/list_05/example_02.webp |
 | tech/poly-3.webp | 폴리우레아 · 남동럭비경기장 스탠드 | images/technology/list_05/example_04.webp |
+- polyurea.svg: pentech.kr/images/technology/technology_logo.svg (폴리우레아 페이지의 펜테크 기본 아이콘)
