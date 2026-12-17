@@ -538,3 +538,10 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 @media (max-width: 860px) {
   .ceo-layout { grid-template-columns: 1fr; gap: 28px; }
 }
+
+/* 원본 사이트로 이동하는 메뉴 (협력기업 · 소식) */
+.site-nav a.nav-external::after { content: "↗"; display: inline-block; margin-left: 3px; font-size: 0.8em; opacity: 0.6; }
+@media (min-width: 801px) and (max-width: 1100px) {
+  .site-nav ul { gap: 18px; }
+  .site-nav a { font-size: 15px; }
+}
