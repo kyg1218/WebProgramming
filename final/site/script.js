@@ -112,13 +112,16 @@ document.addEventListener("DOMContentLoaded", function () {
   var companyLabel = document.getElementById("company-label");
 
   function applyType() {
-    var isPartner = form.elements.type.value === "partner";
+    var type = form.elements.type.value;
+    var isPartner = type === "partner";
     form.querySelectorAll(".quote-only").forEach(function (el) { el.hidden = isPartner; });
-    companyLabel.textContent = isPartner ? "업체명" : "회사명 · 단지명";
+    companyLabel.textContent = isPartner ? "업체명" : (type === "aireka50" ? "단지명" : "회사명 · 단지명");
   }
   form.querySelectorAll('input[name="type"]').forEach(function (r) { r.addEventListener("change", applyType); });
-  if (new URLSearchParams(location.search).get("type") === "partner") {
-    form.querySelector('input[value="partner"]').checked = true;
+  // 주소의 ?type= 값으로 문의 종류를 미리 고른다 (협약, 에어레카 프로젝트 50)
+  var presetType = new URLSearchParams(location.search).get("type");
+  if (presetType === "partner" || presetType === "aireka50") {
+    form.querySelector('input[name="type"][value="' + presetType + '"]').checked = true;
   }
   applyType();
 

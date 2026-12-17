@@ -330,3 +330,22 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   .player { position: static; }
   .playlist-items { max-height: none; }
 }
+
+/* 에어레카 프로젝트 50 강조 */
+.hero-notice { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 24px; padding: 6px 16px 6px 6px; border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 999px; background: rgba(10, 12, 40, 0.45); color: white; font-size: 15px; font-weight: 700; text-decoration: none; transition: background-color 0.2s; }
+.hero-notice span { padding: 3px 10px; border-radius: 999px; background: var(--accent); font-size: 13px; }
+.hero-notice:hover { background: rgba(23, 100, 227, 0.45); }
+.hero-notice::after { content: "→"; }
+.promo { background: var(--logo-dark); color: white; }
+.promo-layout { display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; align-items: center; }
+.promo-badge { display: inline-block; margin: 0 0 18px; padding: 4px 12px; border-radius: 999px; background: var(--accent); color: white; font-size: 14px; font-weight: 800; }
+.promo h2 { color: white; }
+.promo-text > p:not(.promo-badge) { color: #d5d8ec; margin: 20px 0 32px; }
+.promo-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.promo-video { box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); }
+.promo-callout { margin: 32px 0 20px; padding: 22px 24px; border-radius: 12px; background: var(--accent-soft); }
+.promo-callout p { margin: 0; }
+.promo-callout .promo-badge { margin-bottom: 10px; }
+@media (max-width: 900px) {
+  .promo-layout { grid-template-columns: 1fr; gap: 32px; }
+}
