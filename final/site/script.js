@@ -126,6 +126,36 @@ document.addEventListener("DOMContentLoaded", function () {
     if (visible) { showFirst(visible); }
   }
 
+  // 7. 회사소개 특허 · 인증: 종류 필터 + 인증서 크게 보기
+  var certButtons = document.querySelectorAll(".cert-filters .filter-button");
+  certButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      var f = button.dataset.filter;
+      certButtons.forEach(function (b) {
+        b.classList.toggle("active", b === button);
+        b.setAttribute("aria-pressed", String(b === button));
+      });
+      document.querySelectorAll(".cert-gallery li").forEach(function (li) {
+        li.hidden = !(f === "all" || li.dataset.cat === f);
+      });
+    });
+  });
+  var certDialog = document.getElementById("cert-dialog");
+  if (certDialog && typeof certDialog.showModal === "function") {
+    var certImg = document.getElementById("cert-dialog-img");
+    var certTitle = document.getElementById("cert-dialog-title");
+    document.querySelectorAll(".cert-thumb").forEach(function (thumb) {
+      thumb.addEventListener("click", function () {
+        certImg.src = thumb.dataset.full;
+        certImg.alt = thumb.dataset.title;
+        certTitle.textContent = thumb.dataset.title;
+        certDialog.showModal();
+      });
+    });
+    document.getElementById("cert-dialog-close").addEventListener("click", function () { certDialog.close(); });
+    certDialog.addEventListener("click", function (e) { if (e.target === certDialog) { certDialog.close(); } });
+  }
+
   // 5. 문의 양식: 종류에 따라 항목 바꾸기 + 입력 확인 (실제 전송 없음)
   var form = document.getElementById("contact-form");
   if (!form) { return; }

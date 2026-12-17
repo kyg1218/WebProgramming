@@ -261,10 +261,6 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 /* 회사 소개 */
 .vision-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; list-style: none; margin: 0; padding: 0; }
 .vision-num { color: var(--accent); font-weight: 800; font-size: 26px; }
-.cert-layout { display: grid; grid-template-columns: 1.5fr 1fr; gap: 20px; }
-.cert-side { display: grid; gap: 20px; align-content: start; }
-.cert-list { margin: 0; padding-left: 20px; color: var(--muted); font-size: 16px; }
-.cert-list li { margin-bottom: 6px; }
 .timeline { list-style: none; margin: 0; padding: 0 0 0 24px; border-left: 3px solid var(--line); }
 .timeline li { position: relative; display: grid; grid-template-columns: 100px 1fr; gap: 16px; padding: 0 0 22px 18px; }
 .timeline li::before { content: ""; position: absolute; left: -33px; top: 8px; width: 15px; height: 15px; border-radius: 50%; background: var(--accent); border: 3px solid white; box-shadow: 0 0 0 1px #b9cff5; }
@@ -357,7 +353,7 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   .hero { min-height: 72vh; padding: 96px 0 112px; }
   .hero::after { background: rgba(10, 12, 40, 0.68); }
   .page-title { min-height: 0; padding: 80px 0 48px; }
-  .contact-layout, .cert-layout, .two-col, .aireka-layout { grid-template-columns: 1fr; gap: 32px; }
+  .contact-layout, .two-col, .aireka-layout { grid-template-columns: 1fr; gap: 32px; }
   .problem-list.three { grid-template-columns: 1fr; }
   .area-grid, .news-list { grid-template-columns: repeat(2, 1fr); }
   .stage-list { grid-template-columns: 1fr; gap: 14px; }
@@ -484,4 +480,39 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 @media (prefers-reduced-motion: reduce) {
   .solution-card, .media-card { transition: none; }
   .solution-card:hover, .media-card:hover { transform: none; }
+}
+
+/* 특허 · 인증 갤러리 */
+.cert-summary { display: flex; gap: 40px; margin: 0 0 28px; }
+.cert-summary p { margin: 0; }
+.cert-summary strong { display: block; color: var(--accent); font-size: clamp(30px, 3.4vw, 40px); font-weight: 800; line-height: 1.15; }
+.cert-summary span { color: var(--muted); font-size: 15px; font-weight: 700; }
+.cert-filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+.cert-filters .filter-button.active { background: var(--accent); border-color: var(--accent); }
+.cert-filters .filter-button.active .count-badge { background: rgba(255, 255, 255, 0.25); color: white; }
+.cert-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 18px; list-style: none; margin: 0; padding: 0; }
+.cert-gallery li[hidden] { display: none; }
+.cert-thumb { display: flex; flex-direction: column; gap: 6px; width: 100%; height: 100%; padding: 12px 12px 16px; border: 1px solid var(--line); border-radius: 14px; background: white; font: inherit; text-align: left; color: var(--ink); cursor: zoom-in; transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; }
+.cert-thumb:hover { border-color: #b9cff5; box-shadow: 0 10px 24px rgba(16, 19, 63, 0.1); transform: translateY(-2px); }
+.cert-img { display: grid; place-items: center; aspect-ratio: 595 / 842; margin-bottom: 6px; border-radius: 8px; background: var(--tint); overflow: hidden; }
+.cert-img img { max-width: 100%; max-height: 100%; width: auto; height: auto; box-shadow: 0 2px 8px rgba(16, 19, 63, 0.12); }
+.cert-cat { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; color: var(--accent); font-size: 13px; font-weight: 800; }
+.cert-tag { padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-dark); font-size: 12px; }
+.cert-title { color: var(--logo); font-size: 15px; font-weight: 700; line-height: 1.5; }
+.cert-etc { margin: 28px 0 0; padding: 18px 20px; border-radius: 12px; background: white; border: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+.cert-etc strong { display: block; margin-bottom: 4px; color: var(--logo); }
+.cert-dialog { max-width: min(92vw, 720px); max-height: 92vh; padding: 0; border: 0; border-radius: 16px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); }
+.cert-dialog::backdrop { background: rgba(10, 12, 40, 0.72); }
+.cert-dialog-inner { display: grid; gap: 14px; padding: 20px; }
+.cert-dialog-title { margin: 0; padding-right: 72px; color: var(--logo); font-weight: 800; }
+.cert-dialog img { width: 100%; height: auto; max-height: 76vh; object-fit: contain; }
+.cert-dialog-close { position: absolute; top: 14px; right: 14px; border: 1px solid var(--line); background: white; border-radius: 999px; padding: 6px 16px; font: inherit; font-weight: 800; cursor: pointer; }
+.cert-dialog-close:hover { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 520px) {
+  .cert-gallery { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .cert-summary { gap: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cert-thumb { transition: none; }
+  .cert-thumb:hover { transform: none; }
 }

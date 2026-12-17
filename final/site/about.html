@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="㈜펜테크 회사 개요, 핵심 솔루션, 비전, 특허·인증, 연혁, ESG 경영">
   <title>회사소개 | ㈜펜테크 홈페이지 개편안</title>
-  <link rel="stylesheet" href="style.css?v=20261217j">
-  <script src="script.js?v=20261217j" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261217k">
+  <script src="script.js?v=20261217k" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">본문 바로가기</a>
@@ -154,47 +154,135 @@
     <section id="cert" class="tinted" aria-labelledby="cert-title">
       <div class="container">
         <h2 id="cert-title">특허 및 인증</h2>
-        <p class="section-description">기술로 증명하고, 인증으로 신뢰를 완성합니다.</p>
-        <div class="cert-layout">
-          <article class="card">
-            <h3>특허증</h3>
-            <ul class="cert-list">
-              <li>노출식 차열방수 복합공법 및 이에 의한 차열방수 복합 적층제 (국내 · 해외)</li>
-              <li>습기유도로를 적용한 옥상 방수층 보수공법</li>
-              <li>무기질 복합 방수공법</li>
-              <li>건축물 외벽 시트보수공법 및 이를 위한 이동식 고정장치</li>
-              <li>바닥재 시공방법 및 이에 의해 시공되는 바닥재</li>
-              <li>건물옥상면 반사차열공법 및 상기 공법에 의한 반사차열 적층체</li>
-              <li>차열 특성이 우수한 폴리우레아 도막방수재 및 이의 제조 방법</li>
-              <li>건물의 외벽에 대한 보수보강 및 방수공법</li>
-              <li>탄성복합방수구조 및 이를 시공하기 위한 탄성복합방수공법</li>
-              <li>내마모성 및 차열성이 우수한 미끄럼방지 포장재 및 이의 제조 방법</li>
-              <li>융복합형 차열방수페인트 조성물</li>
-              <li>라이닝 조성물을 포함하는 콘크리트 바닥용 친환경 폴리우레탄계 도료 조성물</li>
-            </ul>
-          </article>
-          <div class="cert-side">
-            <article class="card">
-              <h3>환경표지 인증</h3>
-              <ul class="cert-list">
-                <li>루프가드 프리미엄</li>
-                <li>폴리우레아</li>
-                <li>도막형바닥재</li>
-              </ul>
-            </article>
-            <article class="card">
-              <h3>상표 · 기타</h3>
-              <ul class="cert-list">
-                <li>루프가드 · 로드가드 · 펜터가드 상표 등록</li>
-                <li>Mr. ROOF 베트남 상표권 등록</li>
-                <li>폴리우레아 KC인증 (2023)</li>
-                <li>LH 우수 신기술 선정 (2016)</li>
-                <li>에어레카 핵심 기술 특허 3건 (2026, 넥스비전랩 공동)</li>
-              </ul>
-            </article>
-          </div>
+        <p class="section-description">기술로 증명하고, 인증으로 신뢰를 완성합니다. 인증서를 누르면 크게 볼 수 있습니다.</p>
+        <div class="cert-summary">
+          <p><strong>14</strong><span>특허증</span></p>
+          <p><strong>4</strong><span>상표등록</span></p>
+          <p><strong>3</strong><span>환경표지 인증</span></p>
         </div>
+        <div class="cert-filters" role="group" aria-label="인증서 종류">
+          <button type="button" class="filter-button active" data-filter="all" aria-pressed="true">전체 <span class="count-badge">21</span></button>
+          <button type="button" class="filter-button" data-filter="patent" aria-pressed="false">특허증 <span class="count-badge">14</span></button>
+          <button type="button" class="filter-button" data-filter="trademark" aria-pressed="false">상표등록 <span class="count-badge">4</span></button>
+          <button type="button" class="filter-button" data-filter="eco" aria-pressed="false">환경표지 <span class="count-badge">3</span></button>
+        </div>
+        <ul class="cert-gallery">
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-01.webp" data-title="특허증 · 노출식 차열방수 복합공법 및 이에 의한 차열방수 복합 적층제">
+            <span class="cert-img"><img src="images/cert/cert-01-s.webp" alt="" width="320" height="451" loading="lazy"></span>
+            <span class="cert-cat">특허증</span>
+            <span class="cert-title">노출식 차열방수 복합공법 및 이에 의한 차열방수 복합 적층제</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-02.webp" data-title="특허증 · 노출식 차열방수 복합공법 및 이에 의한 차열방수 복합 적층제">
+            <span class="cert-img"><img src="images/cert/cert-02-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증<span class="cert-tag">해외</span></span>
+            <span class="cert-title">노출식 차열방수 복합공법 및 이에 의한 차열방수 복합 적층제</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-03.webp" data-title="특허증 · 습기유도로를 적용한 옥상 방수층 보수공법">
+            <span class="cert-img"><img src="images/cert/cert-03-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증</span>
+            <span class="cert-title">습기유도로를 적용한 옥상 방수층 보수공법</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-04.webp" data-title="특허증 · 무기질 복합 방수공법">
+            <span class="cert-img"><img src="images/cert/cert-04-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증</span>
+            <span class="cert-title">무기질 복합 방수공법</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-05.webp" data-title="특허증 · 건축물 외벽 시트보수공법 및 이를 위한 이동식 고정장치">
+            <span class="cert-img"><img src="images/cert/cert-05-s.webp" alt="" width="320" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증</span>
+            <span class="cert-title">건축물 외벽 시트보수공법 및 이를 위한 이동식 고정장치</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-06.webp" data-title="특허증 · 바닥재 시공방법 및 이에 의해 시공되는 바닥재">
+            <span class="cert-img"><img src="images/cert/cert-06-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증<span class="cert-tag">로드가드</span></span>
+            <span class="cert-title">바닥재 시공방법 및 이에 의해 시공되는 바닥재</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-07.webp" data-title="특허증 · 건물옥상면 반사차열공법 및 상기 공법에 의한 반사차열 적층체">
+            <span class="cert-img"><img src="images/cert/cert-07-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증</span>
+            <span class="cert-title">건물옥상면 반사차열공법 및 상기 공법에 의한 반사차열 적층체</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-08.webp" data-title="특허증 · 차열 특성이 우수한 폴리우레아 도막방수재 및 이의 제조 방법">
+            <span class="cert-img"><img src="images/cert/cert-08-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증<span class="cert-tag">폴리우레아</span></span>
+            <span class="cert-title">차열 특성이 우수한 폴리우레아 도막방수재 및 이의 제조 방법</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-09.webp" data-title="특허증 · 건물의 외벽에 대한 보수보강 및 방수공법">
+            <span class="cert-img"><img src="images/cert/cert-09-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증</span>
+            <span class="cert-title">건물의 외벽에 대한 보수보강 및 방수공법</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-10.webp" data-title="특허증 · 탄성복합방수구조 및 이를 시공하기 위한 탄성복합방수공법">
+            <span class="cert-img"><img src="images/cert/cert-10-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증</span>
+            <span class="cert-title">탄성복합방수구조 및 이를 시공하기 위한 탄성복합방수공법</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-11.webp" data-title="특허증 · 내마모성 및 차열성이 우수한 미끄럼방지 포장재 및 이의 제조 방법">
+            <span class="cert-img"><img src="images/cert/cert-11-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증<span class="cert-tag">로드가드</span></span>
+            <span class="cert-title">내마모성 및 차열성이 우수한 미끄럼방지 포장재 및 이의 제조 방법</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-12.webp" data-title="특허증 · 융복합형 차열방수페인트 조성물">
+            <span class="cert-img"><img src="images/cert/cert-12-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증</span>
+            <span class="cert-title">융복합형 차열방수페인트 조성물</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-13.webp" data-title="특허증 · 라이닝 조성물을 포함하는 콘크리트 바닥용 친환경 폴리우레탄계 도료 조성물">
+            <span class="cert-img"><img src="images/cert/cert-13-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증<span class="cert-tag">펜터가드</span></span>
+            <span class="cert-title">라이닝 조성물을 포함하는 콘크리트 바닥용 친환경 폴리우레탄계 도료 조성물</span>
+          </button></li>
+          <li data-cat="patent"><button type="button" class="cert-thumb" data-full="images/cert/cert-14.webp" data-title="특허증 · 건축물 외관 검사 시스템">
+            <span class="cert-img"><img src="images/cert/cert-14-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">특허증<span class="cert-tag">2026 · AI진단</span></span>
+            <span class="cert-title">건축물 외관 검사 시스템</span>
+          </button></li>
+          <li data-cat="trademark"><button type="button" class="cert-thumb" data-full="images/cert/cert-15.webp" data-title="상표등록 · 펜터가드 상표등록증 (제02류 건축용 도료 등)">
+            <span class="cert-img"><img src="images/cert/cert-15-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">상표등록</span>
+            <span class="cert-title">펜터가드 상표등록증 (제02류 건축용 도료 등)</span>
+          </button></li>
+          <li data-cat="trademark"><button type="button" class="cert-thumb" data-full="images/cert/cert-16.webp" data-title="상표등록 · 펜터가드 상표등록증 (제19류 건축용 발수재료 등)">
+            <span class="cert-img"><img src="images/cert/cert-16-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">상표등록</span>
+            <span class="cert-title">펜터가드 상표등록증 (제19류 건축용 발수재료 등)</span>
+          </button></li>
+          <li data-cat="trademark"><button type="button" class="cert-thumb" data-full="images/cert/cert-17.webp" data-title="상표등록 · 로드가드 상표등록증 (제02류 내약품도료 등)">
+            <span class="cert-img"><img src="images/cert/cert-17-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">상표등록</span>
+            <span class="cert-title">로드가드 상표등록증 (제02류 내약품도료 등)</span>
+          </button></li>
+          <li data-cat="trademark"><button type="button" class="cert-thumb" data-full="images/cert/cert-18.webp" data-title="상표등록 · Mr. ROOF 베트남 상표권 등록">
+            <span class="cert-img"><img src="images/cert/cert-18-s.webp" alt="" width="320" height="166" loading="lazy"></span>
+            <span class="cert-cat">상표등록<span class="cert-tag">해외</span></span>
+            <span class="cert-title">Mr. ROOF 베트남 상표권 등록</span>
+          </button></li>
+          <li data-cat="eco"><button type="button" class="cert-thumb" data-full="images/cert/cert-19.webp" data-title="환경표지 · 환경표지 인증서 (폴리우레아)">
+            <span class="cert-img"><img src="images/cert/cert-19-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">환경표지</span>
+            <span class="cert-title">환경표지 인증서 (폴리우레아)</span>
+          </button></li>
+          <li data-cat="eco"><button type="button" class="cert-thumb" data-full="images/cert/cert-20.webp" data-title="환경표지 · 환경표지 인증서 (루프가드 프리미엄)">
+            <span class="cert-img"><img src="images/cert/cert-20-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">환경표지</span>
+            <span class="cert-title">환경표지 인증서 (루프가드 프리미엄)</span>
+          </button></li>
+          <li data-cat="eco"><button type="button" class="cert-thumb" data-full="images/cert/cert-21.webp" data-title="환경표지 · 환경표지 인증서 (도막형바닥재)">
+            <span class="cert-img"><img src="images/cert/cert-21-s.webp" alt="" width="319" height="452" loading="lazy"></span>
+            <span class="cert-cat">환경표지</span>
+            <span class="cert-title">환경표지 인증서 (도막형바닥재)</span>
+          </button></li>
+        </ul>
+        <p class="cert-etc"><strong>그 밖의 인증 · 선정</strong> 폴리우레아 KC인증(2023) · KS F 4922 폴리우레아 수지 도막방수재 산업표준심의 통과 · LH 우수 신기술 선정(2016) · 루프가드 상표 등록(2013) · 단체표준인증(도막형바닥재 · 미끄럼방지 포장재, 2018)</p>
+        <p class="media-foot">출처: <a class="text-link" href="https://pentech.kr/kor/technology/cert.html" target="_blank" rel="noopener">pentech.kr 특허 및 인증<span class="visually-hidden"> (새 창에서 열림)</span></a></p>
       </div>
+      <dialog class="cert-dialog" id="cert-dialog" aria-labelledby="cert-dialog-title">
+        <div class="cert-dialog-inner">
+          <p class="cert-dialog-title" id="cert-dialog-title"></p>
+          <img id="cert-dialog-img" src="" alt="">
+          <button type="button" class="cert-dialog-close" id="cert-dialog-close">닫기</button>
+        </div>
+      </dialog>
     </section>
 
     <section id="history" aria-labelledby="history-title">
