@@ -40,6 +40,7 @@
 - overview.webp: pentech.kr/images/about/company/s02_01.webp
 - solution-1~5.webp: pentech.kr/images/about/company/s03_01~05.webp (루프가드 · 월터가드 · 펜터가드 · 로드가드 · 폴리우레아)
 - esg.webp: pentech.kr/images/about/company/s04_02_kor.webp
+- vision/vision-1~4.webp: pentech.kr/images/about/vision/s02_01~04.webp (회사 비전 아이콘)
 - ceo.webp, ceo-sign.png: pentech.kr/images/about/ceo/s02_00.webp, 1.png (CEO 인사말 사진 · 서명)
 
 ## 특허 · 인증서 (images/cert/)
