@@ -27,7 +27,11 @@ document.addEventListener("DOMContentLoaded", function () {
         var on = t === tab;
         t.setAttribute("aria-selected", String(on));
         t.tabIndex = on ? 0 : -1;
-        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+        var p = document.getElementById(t.getAttribute("aria-controls"));
+        p.hidden = !on;
+        if (on && p.classList.contains("playlist")) {
+          document.dispatchEvent(new CustomEvent("playlistshown", { detail: p }));
+        }
       });
       if (focus) { tab.focus(); }
     }
@@ -92,22 +96,34 @@ document.addEventListener("DOMContentLoaded", function () {
   if (frame) {
     var playerTitle = document.getElementById("player-title");
     var playerLink = document.getElementById("player-link");
+    // 영상 하나를 큰 화면에 올린다 (autoplay가 true면 바로 재생)
+    var play = function (item, autoplay) {
+      frame.src = "https://www.youtube-nocookie.com/embed/" + item.dataset.video + (autoplay ? "?autoplay=1" : "");
+      playerTitle.textContent = item.querySelector(".playlist-text").lastChild.textContent.trim();
+      playerLink.href = item.href;
+      document.querySelectorAll(".playlist-item").forEach(function (other) {
+        other.classList.toggle("playing", other === item);
+        if (other === item) { other.setAttribute("aria-current", "true"); } else { other.removeAttribute("aria-current"); }
+      });
+    };
     document.querySelectorAll(".playlist-item").forEach(function (item) {
       item.addEventListener("click", function (event) {
         event.preventDefault();
-        var id = item.dataset.video;
-        frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1";
-        playerTitle.textContent = item.querySelector(".playlist-text").lastChild.textContent.trim();
-        playerLink.href = item.href;
-        document.querySelectorAll(".playlist-item").forEach(function (other) {
-          other.classList.toggle("playing", other === item);
-          if (other === item) { other.setAttribute("aria-current", "true"); } else { other.removeAttribute("aria-current"); }
-        });
+        play(item, true);
         if (window.matchMedia("(max-width: 900px)").matches) {
           frame.scrollIntoView({ behavior: "smooth", block: "center" });
         }
       });
     });
+    // 다른 재생목록 탭을 열면 그 목록의 첫 영상을 큰 화면에 올린다 (자동 재생 없음)
+    var showFirst = function (panel) {
+      if (panel.querySelector(".playlist-item.playing")) { return; }
+      var first = panel.querySelector(".playlist-item");
+      if (first) { play(first, false); }
+    };
+    document.addEventListener("playlistshown", function (e) { showFirst(e.detail); });
+    var visible = document.querySelector(".playlist:not([hidden])");
+    if (visible) { showFirst(visible); }
   }
 
   // 5. 문의 양식: 종류에 따라 항목 바꾸기 + 입력 확인 (실제 전송 없음)
