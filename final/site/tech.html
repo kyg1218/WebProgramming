@@ -12,7 +12,7 @@
   <a class="skip-link" href="#main">본문 바로가기</a>
   <header class="site-header">
     <div class="container header-bar">
-      <a class="brand" href="index.html">㈜펜테크<small>PENTECH</small></a>
+      <a class="brand" href="index.html"><img src="images/brand/logo.webp" alt="㈜펜테크 홈" width="154" height="40"></a>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">메뉴</button>
       <nav id="site-nav" class="site-nav" aria-label="주 메뉴">
         <ul>
@@ -23,27 +23,33 @@
           <li><a href="contact.html">상담·문의</a></li>
         </ul>
       </nav>
-      <a class="header-call" href="tel:1599-7041">상담전화 1599-7041</a>
     </div>
   </header>
 
   <main id="main">
-    <section class="page-title" aria-labelledby="page-title">
+    <section class="page-title banner-tech" aria-labelledby="page-title">
+      <div class="banner-media" aria-hidden="true"></div>
       <div class="container">
-        <p class="section-label">공법 소개</p>
+        <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">공법 소개</span></nav>
         <h1 id="page-title">문제 부위에 맞는 공법을 고르세요</h1>
         <p class="section-description">지붕 · 외벽 · 바닥 세 갈래의 방수 · 보수 공법과 AI 균열 진단 시스템을 소개합니다.</p>
       </div>
     </section>
 
-    <section class="tech-section" aria-label="공법 탭">
+    <nav class="local-nav" aria-label="공법 소개 하위 메뉴">
       <div class="container">
-        <div class="tabs" role="tablist" aria-label="공법 분야">
+          <div class="local-tabs" role="tablist" aria-label="공법 분야">
           <button type="button" role="tab" id="tab-roof" aria-controls="roof" aria-selected="true">지붕 · 옥상</button>
           <button type="button" role="tab" id="tab-wall" aria-controls="wall" aria-selected="false" tabindex="-1">외벽</button>
           <button type="button" role="tab" id="tab-floor" aria-controls="floor" aria-selected="false" tabindex="-1">바닥 · 주차장</button>
           <button type="button" role="tab" id="tab-aireka" aria-controls="aireka" aria-selected="false" tabindex="-1">AI 진단</button>
         </div>
+      </div>
+    </nav>
+
+    <section class="tech-section" aria-label="공법 탭">
+      <div class="container">
+        
 
         <div class="tab-panel" id="roof" role="tabpanel" aria-labelledby="tab-roof">
           <div class="panel-intro">
@@ -51,6 +57,12 @@
             <p class="panel-lead">5대 하자 문제를 한 번에 해결하도록 설계된 복합 방수 시스템</p>
             <p>노후 옥상의 문제는 부적절한 공법 선택, 부실 시공, 연간 50℃ 이상에 달하는 온도차로 인한 기존 도막 방수층의 열화 · 파단이 주요 원인입니다.</p>
           </div>
+          <h3>시공 현장</h3>
+          <ul class="photo-strip">
+            <li><figure><img src="images/tech/roof-1.webp" alt="방수 공사를 마친 아파트 옥상 바닥" width="362" height="272" loading="lazy"><figcaption>옥상 슬라브 방수</figcaption></figure></li>
+            <li><figure><img src="images/tech/roof-2.webp" alt="푸른색 방수층으로 마감한 옥상" width="362" height="272" loading="lazy"><figcaption>차열 상도 마감</figcaption></figure></li>
+            <li><figure><img src="images/tech/roof-3.webp" alt="지붕 방수를 마친 아파트 단지를 드론으로 내려다본 모습" width="362" height="272" loading="lazy"><figcaption>아파트 단지 지붕</figcaption></figure></li>
+          </ul>
           <h3>이런 문제가 있다면</h3>
           <ul class="problem-list">
             <li><strong>균열</strong>열팽창 · 수축으로 생긴 미세 균열이 동결로 커집니다.</li>
@@ -76,6 +88,7 @@
           <ol class="process">
             <li>하도 도포</li><li>코너 · 취약 부위 띠 작업</li><li>시트 부착</li><li>중도 함침</li><li>중도 1차 도포</li><li>중도 2차 도포</li><li>상도 차열 코팅</li>
           </ol>
+          <figure class="tab-figure narrow"><img src="images/tech/roof-layers.webp" alt="루프가드 7공정 단면도: 바탕면 위에 하도, 보강 시트, 중도 두 번, 차열 상도가 차례로 쌓인 구조" width="1400" height="1010" loading="lazy"><figcaption>루프가드 공정별 단면 (출처: pentech.kr)</figcaption></figure>
           <p class="apply"><strong>적용 분야</strong> 지붕 슁글(박공), 슬라브, 기와, 칼라 강판, 파라펫</p>
 
           <div class="sub-product">
@@ -92,6 +105,12 @@
             <p class="panel-lead">외벽 하자는 미관 문제가 아닌, 구조 안전의 신호입니다</p>
             <p>외벽 균열은 빗물 침투, 단열재 습윤과 결로 · 곰팡이, 철근 부식으로 이어집니다. 월터가드는 외벽균열보수와 외벽방수도장을 합한 공법입니다.</p>
           </div>
+          <h3>시공 현장</h3>
+          <ul class="photo-strip">
+            <li><figure><img src="images/tech/wall-1.webp" alt="외벽 도장을 새로 마친 아파트 동" width="600" height="450" loading="lazy"><figcaption>외벽 보수 · 방수 도장</figcaption></figure></li>
+            <li><figure><img src="images/tech/wall-2.webp" alt="로프에 매달려 아파트 외벽을 보수하는 작업자" width="445" height="334" loading="lazy"><figcaption>외벽 고소 작업</figcaption></figure></li>
+            <li><figure><img src="images/tech/wall-3.webp" alt="외벽 보수를 마친 아파트 단지" width="362" height="272" loading="lazy"><figcaption>완공 후 단지 전경</figcaption></figure></li>
+          </ul>
           <h3>핵심 기술</h3>
           <ul class="feature-list">
             <li><strong>고탄성 방수 페인트</strong>미세 균열 위에서도 연속적인 방수막을 만들고 자외선 · 비 · 오염에 강합니다.</li>
@@ -126,6 +145,12 @@
             <p class="panel-lead">지하주차장은 건물 중 가장 가혹한 사용 환경입니다</p>
             <p>차량 하중, 타이어 마찰, 오염물, 습기로 바닥이 계속 손상됩니다. 실내 주차장은 펜터가드, 도로 · 보행로는 로드가드로 해결합니다.</p>
           </div>
+          <h3>시공 현장</h3>
+          <ul class="photo-strip">
+            <li><figure><img src="images/tech/floor-1.webp" alt="회색 바닥재로 새로 마감한 지하주차장" width="362" height="272" loading="lazy"><figcaption>지하주차장 바닥</figcaption></figure></li>
+            <li><figure><img src="images/tech/floor-2.webp" alt="파란색 바닥재와 흰 주차선으로 마감한 주차장" width="362" height="272" loading="lazy"><figcaption>주차장 도장 · 구획</figcaption></figure></li>
+            <li><figure><img src="images/tech/floor-3.webp" alt="붉은색 미끄럼 방지 포장을 한 도로" width="362" height="272" loading="lazy"><figcaption>로드가드 도로 포장</figcaption></figure></li>
+          </ul>
           <div class="two-col">
             <article class="card">
               <h3>펜터가드 <small>지하주차장 포장</small></h3>
@@ -157,6 +182,7 @@
             <p class="panel-lead">AI와 드론이 결합한 건물 균열 진단의 새로운 기준</p>
             <p>사람의 눈에 의존하던 외벽 점검을 드론 촬영과 AI 분석으로 바꿨습니다. 균열과 위험 요소를 자동으로 찾아 더 빠르고, 더 정확하고, 더 안전하게 건물을 관리합니다.</p>
           </div>
+          <figure class="tab-figure narrow"><img src="images/tech/aireka.webp" alt="드론이 아파트 외벽을 촬영하며 균열을 분석하는 화면" width="611" height="334" loading="lazy"><figcaption>드론 촬영과 AI 균열 분석 (출처: pentech.kr)</figcaption></figure>
           <ol class="process">
             <li>드론으로 외벽 촬영</li><li>AI가 균열 위치 · 길이 · 심각도 분석</li><li>보수 범위 결정</li><li>시공 전 · 후 비교 리포트</li>
           </ol>
@@ -191,8 +217,8 @@
       </div>
       <div class="footer-note">
         <p>웹프로그래밍 및 AI 에이전트 활용 기말 프로젝트 · 학생이 다시 설계한 개편안이며 ㈜펜테크 공식 사이트가 아닙니다.</p>
-        <p>내용 출처: <a href="https://pentech.kr/kor/">pentech.kr</a> 공개 자료</p>
-        <p>최종 수정일: <time datetime="2026-12-03">2026-12-03</time></p>
+        <p>내용 · 사진 출처: <a href="https://pentech.kr/kor/">pentech.kr</a> 공개 자료 · 글꼴: Pretendard (OFL)</p>
+        <p>최종 수정일: <time datetime="2026-12-17">2026-12-17</time></p>
       </div>
     </div>
   </footer>

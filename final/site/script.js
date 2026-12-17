@@ -3,11 +3,20 @@ document.addEventListener("DOMContentLoaded", function () {
   // 1. 모바일 메뉴 열고 닫기
   var menuButton = document.querySelector(".menu-button");
   var nav = document.getElementById("site-nav");
+  var header = document.querySelector(".site-header");
   if (menuButton && nav) {
     menuButton.addEventListener("click", function () {
       var isOpen = nav.classList.toggle("open");
       menuButton.setAttribute("aria-expanded", String(isOpen));
+      if (header) { header.classList.toggle("menu-open", isOpen); }
     });
+  }
+
+  // 1-1. 홈: 첫 화면을 지나면 투명 헤더를 흰 헤더로 바꾼다
+  if (header && document.body.classList.contains("home")) {
+    var updateHeader = function () { header.classList.toggle("scrolled", window.scrollY > 40); };
+    updateHeader();
+    window.addEventListener("scroll", updateHeader, { passive: true });
   }
 
   // 2. 탭 전환 (공법 소개, 연혁) – 주소의 #roof 같은 값으로 바로 열 수 있다
@@ -25,6 +34,12 @@ document.addEventListener("DOMContentLoaded", function () {
     tabs.forEach(function (tab, i) {
       tab.addEventListener("click", function () {
         select(tab, false);
+        // 하위 메뉴 바가 화면 위에 붙어 있을 때는 바뀐 내용의 처음으로 이동
+        var panel = document.getElementById(tab.getAttribute("aria-controls"));
+        var bar = tablist.closest(".local-nav");
+        if (bar && panel && panel.getBoundingClientRect().top < bar.getBoundingClientRect().bottom) {
+          window.scrollTo({ top: window.scrollY + panel.getBoundingClientRect().top - bar.offsetHeight - 77 - 32, behavior: "smooth" });
+        }
         history.replaceState(null, "", "#" + tab.getAttribute("aria-controls"));
       });
       tab.addEventListener("keydown", function (e) {

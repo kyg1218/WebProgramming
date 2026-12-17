@@ -1,0 +1,23 @@
+# 이미지 안내
+
+모든 사진은 ㈜펜테크 홈페이지(pentech.kr) 공개 자료에서 받아 WebP로 줄였습니다 (2026-12-17). 개편 의뢰처의 자료이지만, 제출 전에 클라이언트에게 사용 확인을 받아 두는 것을 권합니다.
+파일을 같은 이름으로 바꿔 넣으면 화면에 그대로 반영됩니다. 파일이 없으면 남색 배경이나 연한 회색 면이 대신 보입니다.
+
+| 파일 | 쓰이는 곳 | 원본 (pentech.kr) |
+|---|---|---|
+| hero/home.webp | 홈 첫 화면 배경 | images/main/s01_02_pc.webp |
+| home/roof.webp | 홈 부위 카드 · 지붕 | images/technology/list_01/example_02.webp |
+| home/wall.webp | 홈 부위 카드 · 외벽 | images/technology/list_02/example_05.webp |
+| home/floor.webp | 홈 부위 카드 · 바닥 | images/technology/list_03/example_01.webp |
+| home/aireka.webp | 홈 부위 카드 · 진단 | images/about/company/s04_01.webp |
+| banner/tech.webp | 공법 소개 배너 | images/technology/s01_bg.webp |
+| banner/cases.webp | 시공 사례 배너 | images/main/s01_03_pc.webp |
+| banner/about.webp | 회사 소개 배너 | images/about/s01_bg.webp |
+| banner/contact.webp | 상담·문의 배너 | images/technology/list_01/s01_bg.webp |
+| tech/roof-layers.webp | 공법 · 루프가드 단면도 | images/technology/list_01/01_kor.webp |
+| tech/roof-1~3.webp | 공법 · 지붕 시공 현장 | images/technology/list_01/example_02, 06, 09 |
+| tech/wall-1~3.webp | 공법 · 외벽 시공 현장 | list_02/example_05, about/company/s02_01, list_02/example_03 |
+| tech/floor-1~3.webp | 공법 · 바닥 시공 현장 | list_03/example_01, 05, list_04/example_01 |
+| tech/aireka.webp | 공법 · 에어레카 | images/about/company/s04_01.webp |
+
+원본 해상도가 낮은 사진(가로 362px 등)은 크게 띄우면 흐릿할 수 있습니다. 클라이언트에게 원본을 받으면 교체하세요.

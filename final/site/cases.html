@@ -12,7 +12,7 @@
   <a class="skip-link" href="#main">본문 바로가기</a>
   <header class="site-header">
     <div class="container header-bar">
-      <a class="brand" href="index.html">㈜펜테크<small>PENTECH</small></a>
+      <a class="brand" href="index.html"><img src="images/brand/logo.webp" alt="㈜펜테크 홈" width="154" height="40"></a>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">메뉴</button>
       <nav id="site-nav" class="site-nav" aria-label="주 메뉴">
         <ul>
@@ -23,18 +23,29 @@
           <li><a href="contact.html">상담·문의</a></li>
         </ul>
       </nav>
-      <a class="header-call" href="tel:1599-7041">상담전화 1599-7041</a>
     </div>
   </header>
 
   <main id="main">
-    <section class="page-title" aria-labelledby="page-title">
+    <section class="page-title banner-cases" aria-labelledby="page-title">
+      <div class="banner-media" aria-hidden="true"></div>
       <div class="container">
-        <p class="section-label">시공 사례 · 옥상남TV</p>
+        <nav class="breadcrumb" aria-label="현재 위치"><a href="index.html">홈</a><span aria-hidden="true">›</span><span aria-current="page">시공 사례</span></nav>
         <h1 id="page-title">실제 현장을 영상으로 확인하세요</h1>
         <p class="section-description">펜테크가 운영하는 유튜브 채널 옥상남TV의 시공 영상을 주제별 재생목록으로 정리했습니다. 목록에서 영상을 고르면 왼쪽 큰 화면에서 바로 재생됩니다.</p>
       </div>
     </section>
+
+    <nav class="local-nav" aria-label="시공 사례 하위 메뉴">
+      <div class="container">
+          <div class="local-tabs" role="tablist" aria-label="주제별 재생목록">
+          <button type="button" role="tab" id="tab-roof" aria-controls="roof" aria-selected="true">지붕 방수 <span class="count-badge">8</span></button>
+          <button type="button" role="tab" id="tab-wall" aria-controls="wall" aria-selected="false" tabindex="-1">외벽 보수 <span class="count-badge">8</span></button>
+          <button type="button" role="tab" id="tab-floor" aria-controls="floor" aria-selected="false" tabindex="-1">바닥 · 주차장 <span class="count-badge">3</span></button>
+          <button type="button" role="tab" id="tab-polyurea" aria-controls="polyurea" aria-selected="false" tabindex="-1">폴리우레아 <span class="count-badge">3</span></button>
+          </div>
+      </div>
+    </nav>
 
     <section class="cases-section" aria-labelledby="player-title">
       <div class="container watch-layout">
@@ -47,12 +58,7 @@
           <p><a class="text-link" id="player-link" href="https://www.youtube.com/watch?v=A-2iZnkZ9Fo">유튜브에서 보기</a></p>
         </div>
         <div class="playlists">
-          <div class="tabs small" role="tablist" aria-label="주제별 재생목록">
-          <button type="button" role="tab" id="tab-roof" aria-controls="roof" aria-selected="true">지붕 방수 <span class="count-badge">8</span></button>
-          <button type="button" role="tab" id="tab-wall" aria-controls="wall" aria-selected="false" tabindex="-1">외벽 보수 <span class="count-badge">8</span></button>
-          <button type="button" role="tab" id="tab-floor" aria-controls="floor" aria-selected="false" tabindex="-1">바닥 · 주차장 <span class="count-badge">3</span></button>
-          <button type="button" role="tab" id="tab-polyurea" aria-controls="polyurea" aria-selected="false" tabindex="-1">폴리우레아 <span class="count-badge">3</span></button>
-          </div>
+          
           <div class="tab-panel playlist" id="roof" role="tabpanel" aria-labelledby="tab-roof">
             <p class="playlist-desc">루프가드로 옥상·지붕 누수를 해결한 현장 · 8편</p>
             <ol class="playlist-items">
@@ -191,8 +197,8 @@
       </div>
       <div class="footer-note">
         <p>웹프로그래밍 및 AI 에이전트 활용 기말 프로젝트 · 학생이 다시 설계한 개편안이며 ㈜펜테크 공식 사이트가 아닙니다.</p>
-        <p>내용 출처: <a href="https://pentech.kr/kor/">pentech.kr</a> 공개 자료</p>
-        <p>최종 수정일: <time datetime="2026-12-03">2026-12-03</time></p>
+        <p>내용 · 사진 출처: <a href="https://pentech.kr/kor/">pentech.kr</a> 공개 자료 · 글꼴: Pretendard (OFL)</p>
+        <p>최종 수정일: <time datetime="2026-12-17">2026-12-17</time></p>
       </div>
     </div>
   </footer>

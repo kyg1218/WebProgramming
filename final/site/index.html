@@ -8,11 +8,11 @@
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#main">본문 바로가기</a>
   <header class="site-header">
     <div class="container header-bar">
-      <a class="brand" href="index.html">㈜펜테크<small>PENTECH</small></a>
+      <a class="brand" href="index.html"><img src="images/brand/logo.webp" alt="㈜펜테크 홈" width="154" height="40"></a>
       <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">메뉴</button>
       <nav id="site-nav" class="site-nav" aria-label="주 메뉴">
         <ul>
@@ -23,28 +23,32 @@
           <li><a href="contact.html">상담·문의</a></li>
         </ul>
       </nav>
-      <a class="header-call" href="tel:1599-7041">상담전화 1599-7041</a>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-layout">
-        <div>
-          <p class="eyebrow">건설보수 전문기업 ㈜펜테크</p>
-          <h1 id="hero-title">경험에 데이터를 더하다</h1>
-          <p class="lead">민원은 줄이고, 책임은 분명하게.<br>지붕 · 외벽 · 바닥의 방수와 보수, 펜테크가 해결합니다.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="contact.html#inquiry">견적 문의하기</a>
-            <a class="button outline-light" href="tech.html">공법 살펴보기</a>
-          </div>
+      <!-- 배경 사진: images/hero/home.jpg (없으면 남색 배경이 보임). 영상은 클라이언트 원본을 받은 뒤 추가 -->
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">건설보수 전문기업 ㈜펜테크</p>
+        <h1 id="hero-title">경험에 데이터를 더하다</h1>
+        <p class="lead">지붕 · 외벽 · 바닥의 방수와 보수,<br>민원은 줄이고 책임은 분명하게 해결합니다.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="contact.html#inquiry">견적 문의하기</a>
+          <a class="button outline-light" href="tech.html">공법 살펴보기</a>
         </div>
-        <ul class="hero-facts" aria-label="펜테크를 믿을 수 있는 근거">
-          <li><strong>2007년 설립</strong><span>건설보수 한 분야에서 쌓은 경험</span></li>
-          <li><strong>특허 · 환경표지 인증</strong><span>공법과 자재를 인증으로 확인</span></li>
-          <li><strong>AI · 드론 균열 진단</strong><span>에어레카로 외벽 상태를 데이터로 확인</span></li>
-        </ul>
       </div>
+      <a class="hero-scroll" href="#area-title">아래로 이동</a>
+    </section>
+
+    <section class="stats-band" aria-label="펜테크를 믿을 수 있는 근거">
+      <ul class="container stats">
+        <li><strong>2007</strong><span>설립 이후 건설보수 한 분야</span></li>
+        <li><strong>특허 · 인증</strong><span>공법 특허와 환경표지 인증</span></li>
+        <li><strong>618%</strong><span>월터가드 중도 파단시 신장률</span></li>
+        <li><strong>AI · 드론</strong><span>에어레카 외벽 균열 진단</span></li>
+      </ul>
     </section>
 
     <section aria-labelledby="area-title">
@@ -55,7 +59,7 @@
         <ul class="area-grid">
           <li>
             <a class="area-card" href="tech.html#roof">
-              <span class="area-icon" aria-hidden="true">▲</span>
+              <span class="area-photo photo-roof" aria-hidden="true"></span>
               <h3>지붕 · 옥상</h3>
               <p>옥상 누수, 들뜸, 균열</p>
               <span class="area-product">루프가드 · 폴리우레아</span>
@@ -63,7 +67,7 @@
           </li>
           <li>
             <a class="area-card" href="tech.html#wall">
-              <span class="area-icon" aria-hidden="true">▮</span>
+              <span class="area-photo photo-wall" aria-hidden="true"></span>
               <h3>외벽</h3>
               <p>외벽 균열, 백화, 실내 누수</p>
               <span class="area-product">월터가드</span>
@@ -71,15 +75,15 @@
           </li>
           <li>
             <a class="area-card" href="tech.html#floor">
-              <span class="area-icon" aria-hidden="true">▬</span>
+              <span class="area-photo photo-floor" aria-hidden="true"></span>
               <h3>바닥 · 주차장</h3>
               <p>분진, 타이어 자국, 미끄럼</p>
               <span class="area-product">펜터가드 · 로드가드</span>
             </a>
           </li>
           <li>
-            <a class="area-card highlight" href="tech.html#aireka">
-              <span class="area-icon" aria-hidden="true">◎</span>
+            <a class="area-card" href="tech.html#aireka">
+              <span class="area-photo photo-aireka" aria-hidden="true"></span>
               <h3>진단 시스템</h3>
               <p>드론과 AI로 외벽 균열 검사</p>
               <span class="area-product">에어레카(AIREKA)</span>
@@ -146,7 +150,7 @@
       </div>
     </section>
 
-    <section class="tinted" aria-labelledby="partner-title">
+    <section class="partner-band" aria-labelledby="partner-title">
       <div class="container partner-layout">
         <div>
           <p class="section-label">협약사 모집</p>
@@ -182,8 +186,8 @@
       </div>
       <div class="footer-note">
         <p>웹프로그래밍 및 AI 에이전트 활용 기말 프로젝트 · 학생이 다시 설계한 개편안이며 ㈜펜테크 공식 사이트가 아닙니다.</p>
-        <p>내용 출처: <a href="https://pentech.kr/kor/">pentech.kr</a> 공개 자료</p>
-        <p>최종 수정일: <time datetime="2026-12-03">2026-12-03</time></p>
+        <p>내용 · 사진 출처: <a href="https://pentech.kr/kor/">pentech.kr</a> 공개 자료 · 글꼴: Pretendard (OFL)</p>
+        <p>최종 수정일: <time datetime="2026-12-17">2026-12-17</time></p>
       </div>
     </div>
   </footer>
