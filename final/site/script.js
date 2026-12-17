@@ -140,6 +140,29 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
   });
+  // 주소의 ?cert= 값으로 처음 보여 줄 인증서를 고른다 (종류: patent 등, 공법: road 등)
+  var certItems = document.querySelectorAll(".cert-gallery li");
+  var certNotice = document.getElementById("cert-notice");
+  var certParam = new URLSearchParams(location.search).get("cert");
+  var productNames = { roof: "루프가드", parking: "펜터가드", road: "로드가드", polyurea: "폴리우레아", aireka: "에어레카" };
+  if (certParam && certItems.length) {
+    var byType = document.querySelector('.cert-filters [data-filter="' + certParam + '"]');
+    if (byType) {
+      byType.click();
+    } else if (productNames[certParam]) {
+      var shown = 0;
+      certItems.forEach(function (li) {
+        li.hidden = li.dataset.product !== certParam;
+        if (!li.hidden) { shown += 1; }
+      });
+      certButtons.forEach(function (b) { b.classList.remove("active"); b.setAttribute("aria-pressed", "false"); });
+      document.getElementById("cert-notice-text").textContent = productNames[certParam] + " 관련 인증서 " + shown + "건을 보고 있습니다.";
+      certNotice.hidden = false;
+    }
+  }
+  certButtons.forEach(function (b) { b.addEventListener("click", function () { if (certNotice) { certNotice.hidden = true; } }); });
+  var showAll = document.getElementById("cert-show-all");
+  if (showAll) { showAll.addEventListener("click", function () { document.querySelector('.cert-filters [data-filter="all"]').click(); }); }
   var certDialog = document.getElementById("cert-dialog");
   if (certDialog && typeof certDialog.showModal === "function") {
     var certImg = document.getElementById("cert-dialog-img");

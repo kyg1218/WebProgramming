@@ -59,7 +59,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .local-tabs [role="tab"]:hover, .local-links a:hover { color: var(--accent); }
 .local-tabs [aria-selected="true"] { color: var(--logo); border-bottom-color: var(--accent); }
 .local-nav + section { padding-top: clamp(56px, 7vw, 88px); }
-.local-extra { margin-left: auto; align-self: center; white-space: nowrap; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 15px; font-weight: 800; text-decoration: none; transition: background 0.2s, color 0.2s; }
+.local-extras { display: flex; gap: 8px; margin-left: auto; align-self: center; }
+.local-extra { align-self: center; white-space: nowrap; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 15px; font-weight: 800; text-decoration: none; transition: background 0.2s, color 0.2s; }
 .local-extra:hover { background: var(--accent); color: white; }
 .local-tabs .count-badge { margin-left: 4px; background: var(--accent-soft); color: var(--accent); }
 .header-bar { display: flex; align-items: center; gap: 32px; min-height: 76px; }
@@ -359,7 +360,8 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   .stage-list { grid-template-columns: 1fr; gap: 14px; }
   .stage-list li + li::before { display: none; }
   .aireka-strip { grid-template-columns: 1fr; gap: 16px; padding: 16px 16px 22px; }
-  .local-extra { margin-left: 12px; padding: 6px 12px; font-size: 14px; }
+  .local-extras { margin-left: 12px; }
+  .local-extra { padding: 6px 12px; font-size: 14px; }
   .contact-layout > div:first-child { position: static; }
   .video-grid { grid-template-columns: repeat(2, 1fr); }
   .partner-layout, .cta-layout, .section-head-row, .footer-layout { flex-direction: column; align-items: flex-start; }
@@ -516,3 +518,8 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   .cert-thumb { transition: none; }
   .cert-thumb:hover { transform: none; }
 }
+.cert-link { margin: -8px 0 24px; }
+.cert-link a { color: var(--accent); font-weight: 800; text-decoration: none; }
+.cert-link a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.cert-notice { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 0 0 18px; padding: 12px 16px; border-radius: 10px; background: var(--accent-soft); color: var(--logo); font-weight: 700; }
+.text-button { border: 0; background: none; padding: 0; color: var(--accent); font: inherit; font-weight: 800; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
