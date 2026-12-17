@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="자주 묻는 질문과 견적·협약 문의 양식">
   <title>상담·문의 | ㈜펜테크 홈페이지 개편안</title>
-  <link rel="stylesheet" href="style.css?v=20261217b">
-  <script src="script.js?v=20261217b" defer></script>
+  <link rel="stylesheet" href="style.css?v=20261217c">
+  <script src="script.js?v=20261217c" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">본문 바로가기</a>
@@ -46,7 +46,7 @@
       </div>
     </nav>
 
-    <section id="faq" class="tinted" aria-labelledby="faq-title">
+    <section id="faq" aria-labelledby="faq-title">
       <div class="container">
         <h2 id="faq-title">자주 묻는 질문</h2>
         <p class="section-description">질문을 누르면 답변이 열립니다.</p>
@@ -84,12 +84,17 @@
       </div>
     </section>
 
-    <section id="inquiry" aria-labelledby="inquiry-title">
+    <section id="inquiry" class="tinted" aria-labelledby="inquiry-title">
       <div class="container contact-layout">
         <div>
           <h2 id="inquiry-title">온라인 문의</h2>
           <p class="section-description">문의 종류를 고르면 필요한 항목이 바뀝니다.</p>
           <p class="form-notice">수업용 개편안이라 이 양식은 화면만 있고 실제로 전송되지 않습니다. 실제 개인정보는 입력하지 마세요.</p>
+          <div class="contact-side-card">
+            <span>전화로 바로 상담하기</span>
+            <a href="tel:15997041">1599-7041</a>
+            <p>양식 작성이 어렵다면 고객센터로 연락해 주세요.</p>
+          </div>
         </div>
         <form class="contact-form" id="contact-form" novalidate>
           <fieldset class="type-select">
@@ -99,7 +104,7 @@
             <label><input type="radio" name="type" value="aireka50"> 에어레카 프로젝트 50 신청</label>
           </fieldset>
 
-          <div class="field quote-only">
+          <div class="field half quote-only">
             <label for="area">시공 부위</label>
             <select id="area" name="area">
               <option value="roof">지붕 · 옥상</option>
@@ -109,7 +114,7 @@
               <option value="unknown">잘 모르겠음</option>
             </select>
           </div>
-          <div class="field quote-only">
+          <div class="field half quote-only">
             <label for="building">건물 종류</label>
             <select id="building" name="building">
               <option value="apt">아파트</option>
@@ -120,19 +125,19 @@
             </select>
           </div>
 
-          <div class="field">
+          <div class="field half">
             <label for="name">담당자명 <span class="required">*</span></label>
             <input id="name" name="name" type="text" autocomplete="off" required>
           </div>
-          <div class="field">
+          <div class="field half">
             <label for="company"><span id="company-label">회사명 · 단지명</span> <span class="required">*</span></label>
             <input id="company" name="company" type="text" autocomplete="off" required>
           </div>
-          <div class="field">
+          <div class="field half">
             <label for="phone">연락처 <span class="required">*</span></label>
             <input id="phone" name="phone" type="tel" autocomplete="off" placeholder="예: 010-0000-0000" required>
           </div>
-          <div class="field">
+          <div class="field half">
             <label for="email">이메일 <span class="required">*</span></label>
             <input id="email" name="email" type="email" autocomplete="off" placeholder="예: name@example.com" required>
           </div>
