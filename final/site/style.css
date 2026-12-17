@@ -128,7 +128,9 @@ h2 small, h3 small { font-size: 0.6em; color: var(--muted); font-weight: 700; ma
 .photo-floor { background-image: url("images/home/floor.webp"); }
 .photo-aireka { background-image: url("images/home/aireka.webp"); }
 .area-card p { color: var(--muted); margin: 0 0 10px; }
-.area-product { margin-top: auto; font-weight: 800; color: var(--accent); font-size: 16px; }
+.area-product { margin-top: auto; font-weight: 800; color: var(--accent); font-size: 16px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; min-height: 44px; }
+.area-logo { height: 40px; width: auto; }
+.area-product > span { font-size: 15px; color: var(--muted); }
 
 /* 신뢰 근거: 테두리 상자 대신 위쪽 선만 */
 .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; margin-top: 48px; }
@@ -174,6 +176,11 @@ h2 small, h3 small { font-size: 0.6em; color: var(--muted); font-weight: 700; ma
 .tabs.small [role="tab"] { padding: 10px 18px; font-size: 16px; }
 .tab-panel h3 { margin-top: 40px; }
 .panel-intro { max-width: 50em; }
+.product-logo { display: block; height: 52px; width: auto; margin-bottom: 14px; }
+.product-logo.small { height: 40px; margin-bottom: 12px; }
+.product-logo + h2, .product-logo + h3, .product-logos + h2 { margin-top: 0; }
+.product-logos { display: flex; gap: 28px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+.product-logos .product-logo { margin-bottom: 0; }
 .panel-lead { font-size: 21px; font-weight: 800; color: var(--accent); margin: 8px 0; }
 .problem-list, .feature-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; list-style: none; margin: 0; padding: 0; }
 .problem-list li, .feature-list li { background: var(--tint); border-radius: 10px; padding: 18px; color: var(--muted); font-size: 16px; }

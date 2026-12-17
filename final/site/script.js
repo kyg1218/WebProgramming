@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", function () {
     window.addEventListener("scroll", updateHeader, { passive: true });
   }
 
-  // 2. 탭 전환 (공법 소개, 연혁) – 주소의 #roof 같은 값으로 바로 열 수 있다
+  // 2. 탭 전환 (기술공법, 연혁) – 주소의 #roof 같은 값으로 바로 열 수 있다
   document.querySelectorAll('[role="tablist"]').forEach(function (tablist) {
     var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
     function select(tab, focus) {
