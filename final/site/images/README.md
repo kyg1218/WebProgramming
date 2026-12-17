@@ -24,3 +24,13 @@
 
 ## 공법 로고 (images/tech/logos/)
 - roofguard.svg, wallterguard.svg, penterguard.svg, roadguard.svg: pentech.kr/images/technology/technology_logo1~4.svg (공법 상세 페이지의 제품 로고)
+
+## 기술공법 탭 분리 (지하주차장 · 바닥/도로 · 폴리우레아)
+| 파일 | 쓰는 곳 | pentech.kr 원본 |
+|---|---|---|
+| tech/parking-3.webp | 지하주차장 · 물류센터 주차구역 | images/technology/list_03/example_04.webp |
+| tech/road-2.webp, home/road.webp | 바닥 · 도로 · 학교 주변 보도 | images/technology/list_04/example_03.webp |
+| tech/road-3.webp | 바닥 · 도로 · 학교 운동장 스탠드 | images/technology/list_04/example_04.webp |
+| tech/poly-1.webp, home/poly.webp | 폴리우레아 · 광주시민체육관 야외 수영장 | images/technology/list_05/example_01.webp |
+| tech/poly-2.webp | 폴리우레아 · 실내수영장 | images/technology/list_05/example_02.webp |
+| tech/poly-3.webp | 폴리우레아 · 남동럭비경기장 스탠드 | images/technology/list_05/example_04.webp |

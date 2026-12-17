@@ -59,6 +59,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .local-tabs [role="tab"]:hover, .local-links a:hover { color: var(--accent); }
 .local-tabs [aria-selected="true"] { color: var(--logo); border-bottom-color: var(--accent); }
 .local-nav + section { padding-top: clamp(56px, 7vw, 88px); }
+.local-extra { margin-left: auto; align-self: center; white-space: nowrap; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: 15px; font-weight: 800; text-decoration: none; transition: background 0.2s, color 0.2s; }
+.local-extra:hover { background: var(--accent); color: white; }
 .local-tabs .count-badge { margin-left: 4px; background: var(--accent-soft); color: var(--accent); }
 .header-bar { display: flex; align-items: center; gap: 32px; min-height: 76px; }
 .brand { display: block; flex-shrink: 0; }
@@ -118,7 +120,7 @@ h2 small, h3 small { font-size: 0.6em; color: var(--muted); font-weight: 700; ma
 .tag { display: inline-block; background: var(--accent-soft); color: var(--accent-dark); font-size: 14px; font-weight: 800; border-radius: 5px; padding: 1px 9px; margin-right: 8px; }
 
 /* 부위 선택 카드: 위에 사진, 아래에 글. 사진이 없으면 연한 남색 면이 보인다 */
-.area-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; list-style: none; margin: 0; padding: 0; }
+.area-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px; list-style: none; margin: 0; padding: 0; }
 .area-card { display: flex; flex-direction: column; height: 100%; color: var(--ink); text-decoration: none; }
 .area-photo { display: block; aspect-ratio: 4 / 3; margin-bottom: 20px; border-radius: 14px; background: #e4e7f2 center / cover no-repeat; transition: transform 0.3s; }
 .area-card:hover .area-photo { transform: scale(1.02); }
@@ -126,7 +128,17 @@ h2 small, h3 small { font-size: 0.6em; color: var(--muted); font-weight: 700; ma
 .photo-roof { background-image: url("images/home/roof.webp"); }
 .photo-wall { background-image: url("images/home/wall.webp"); }
 .photo-floor { background-image: url("images/home/floor.webp"); }
-.photo-aireka { background-image: url("images/home/aireka.webp"); }
+.photo-road { background-image: url("images/home/road.webp"); }
+.photo-poly { background-image: url("images/home/poly.webp"); }
+.area-product.product-text { font-size: 18px; letter-spacing: 0.02em; }
+.aireka-strip { display: grid; grid-template-columns: 280px 1fr auto; gap: 32px; align-items: center; margin-top: 48px; padding: 20px 32px 20px 20px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(90deg, white, var(--accent-soft)); color: var(--ink); text-decoration: none; transition: border-color 0.2s, box-shadow 0.2s; }
+.aireka-strip:hover { border-color: #b9cff5; box-shadow: 0 12px 28px rgba(16, 19, 63, 0.08); }
+.aireka-strip-photo { aspect-ratio: 16 / 9; border-radius: 12px; background: url("images/home/aireka.webp") center / cover no-repeat; }
+.aireka-strip-text { display: grid; gap: 6px; }
+.aireka-strip-text .section-label { margin: 0; font-size: 15px; }
+.aireka-strip-text strong { color: var(--logo); font-size: clamp(19px, 2vw, 23px); }
+.aireka-strip-text span:last-child { color: var(--muted); font-size: 16px; }
+.aireka-strip-more { color: var(--accent); font-weight: 800; white-space: nowrap; }
 .area-card p { color: var(--muted); margin: 0 0 10px; }
 .area-product { margin-top: auto; font-weight: 800; color: var(--accent); font-size: 16px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; min-height: 44px; }
 .area-logo { height: 40px; width: auto; }
@@ -181,6 +193,15 @@ h2 small, h3 small { font-size: 0.6em; color: var(--muted); font-weight: 700; ma
 .product-logo + h2, .product-logo + h3, .product-logos + h2 { margin-top: 0; }
 .product-logos { display: flex; gap: 28px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
 .product-logos .product-logo { margin-bottom: 0; }
+.product-name-mark { display: inline-block; margin: 0 0 14px; padding: 10px 16px; border: 2px solid var(--logo); border-radius: 8px; color: var(--logo); font-size: 18px; font-weight: 800; letter-spacing: 0.12em; line-height: 1; }
+.problem-list.three { grid-template-columns: repeat(3, 1fr); }
+.aireka-section { scroll-margin-top: 150px; background: linear-gradient(180deg, var(--accent-soft), white); border-top: 1px solid var(--line); }
+.aireka-layout { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
+.aireka-section .section-label { margin-bottom: 8px; }
+.aireka-section .button { margin: 6px 8px 0 0; }
+.aireka-figure { margin: 0; }
+.aireka-figure img { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 16px 40px rgba(16, 19, 63, 0.14); }
+.aireka-figure figcaption { color: var(--muted); font-size: 15px; margin-top: 10px; }
 .panel-lead { font-size: 21px; font-weight: 800; color: var(--accent); margin: 8px 0; }
 .problem-list, .feature-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; list-style: none; margin: 0; padding: 0; }
 .problem-list li, .feature-list li { background: var(--tint); border-radius: 10px; padding: 18px; color: var(--muted); font-size: 16px; }
@@ -293,6 +314,9 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
 /* 반응형 */
 @media (max-width: 1000px) {
   .area-grid, .trust-grid, .vision-grid, .stats { grid-template-columns: repeat(2, 1fr); }
+  .area-grid { grid-template-columns: repeat(3, 1fr); }
+  .aireka-strip { grid-template-columns: 220px 1fr; }
+  .aireka-strip-more { display: none; }
   .stats { row-gap: 24px; }
   .stats li:nth-child(odd) { border-left: 0; padding-left: 0; }
   }
@@ -308,7 +332,11 @@ tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
   .hero { min-height: 72vh; padding: 96px 0 112px; }
   .hero::after { background: rgba(10, 12, 40, 0.68); }
   .page-title { min-height: 0; padding: 80px 0 48px; }
-  .contact-layout, .cert-layout, .two-col { grid-template-columns: 1fr; gap: 32px; }
+  .contact-layout, .cert-layout, .two-col, .aireka-layout { grid-template-columns: 1fr; gap: 32px; }
+  .problem-list.three { grid-template-columns: 1fr; }
+  .area-grid { grid-template-columns: repeat(2, 1fr); }
+  .aireka-strip { grid-template-columns: 1fr; gap: 16px; padding: 16px 16px 22px; }
+  .local-extra { margin-left: 12px; padding: 6px 12px; font-size: 14px; }
   .contact-layout > div:first-child { position: static; }
   .video-grid { grid-template-columns: repeat(2, 1fr); }
   .partner-layout, .cta-layout, .section-head-row, .footer-layout { flex-direction: column; align-items: flex-start; }

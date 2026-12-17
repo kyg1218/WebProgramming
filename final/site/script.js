@@ -47,10 +47,15 @@ document.addEventListener("DOMContentLoaded", function () {
         if (e.key === "ArrowLeft") { select(tabs[(i - 1 + tabs.length) % tabs.length], true); }
       });
     });
-    var hash = location.hash.slice(1);
-    tabs.forEach(function (t) {
-      if (t.getAttribute("aria-controls") === hash) { select(t, false); }
-    });
+    function openFromHash() {
+      var hash = location.hash.slice(1);
+      if (hash === "floor") { hash = "parking"; } // 예전 주소(#floor) 호환
+      tabs.forEach(function (t) {
+        if (t.getAttribute("aria-controls") === hash) { select(t, false); }
+      });
+    }
+    openFromHash();
+    window.addEventListener("hashchange", openFromHash);
   });
 
   // 3. 시공 사례 부위 필터
