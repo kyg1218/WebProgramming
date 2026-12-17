@@ -35,3 +35,8 @@
 | tech/poly-2.webp | 폴리우레아 · 실내수영장 | images/technology/list_05/example_02.webp |
 | tech/poly-3.webp | 폴리우레아 · 남동럭비경기장 스탠드 | images/technology/list_05/example_04.webp |
 - polyurea.svg: pentech.kr/images/technology/technology_logo.svg (폴리우레아 페이지의 펜테크 기본 아이콘)
+
+## 회사소개 (images/about/)
+- overview.webp: pentech.kr/images/about/company/s02_01.webp
+- solution-1~5.webp: pentech.kr/images/about/company/s03_01~05.webp (루프가드 · 월터가드 · 펜터가드 · 로드가드 · 폴리우레아)
+- esg.webp: pentech.kr/images/about/company/s04_02_kor.webp
